@@ -87,7 +87,7 @@ def bm25(query: str, docs: Sequence[Document], *, k1: float = 1.5, b: float = .7
     if not docs:
         return {}
     terms = [Counter(tokenize(d.searchable_text)) for d in docs]
-    query_terms = set(tokenize(query))
+    query_terms = sorted(set(tokenize(query)))  # Stable floating-point summation order.
     df = Counter(t for tf in terms for t in tf)
     lengths = [sum(tf.values()) for tf in terms]
     average_length = sum(lengths) / len(docs) or 1.
