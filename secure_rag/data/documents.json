@@ -1,0 +1,218 @@
+[
+  {
+    "id": "A-LEAVE",
+    "tenant": "aurora",
+    "roles": [
+      "*"
+    ],
+    "title": "Annual leave policy",
+    "text": "Employees receive 22 days of annual leave. Submit leave requests in PeopleHub two weeks in advance."
+  },
+  {
+    "id": "A-MFA",
+    "tenant": "aurora",
+    "roles": [
+      "*"
+    ],
+    "title": "MFA enrollment",
+    "text": "Enroll a second authentication factor using an approved security key. Contact the service desk if your credential recovery fails."
+  },
+  {
+    "id": "A-DEVICE",
+    "tenant": "aurora",
+    "roles": [
+      "*"
+    ],
+    "title": "Missing company device",
+    "text": "Report a missing device to the service desk within 30 minutes. Security will remotely disable its access."
+  },
+  {
+    "id": "A-BILLING",
+    "tenant": "aurora",
+    "roles": [
+      "finance"
+    ],
+    "title": "Billing approval",
+    "text": "Billing above 5000 credits requires two finance approvals. Retain the signed invoice in Accounts."
+  },
+  {
+    "id": "A-EXPENSE",
+    "tenant": "aurora",
+    "roles": [
+      "*"
+    ],
+    "title": "Expense policy",
+    "text": "Submit an expense claim with a receipt within 30 days. Meals have a 45 credit daily cap."
+  },
+  {
+    "id": "A-INCIDENT",
+    "tenant": "aurora",
+    "roles": [
+      "security"
+    ],
+    "title": "Incident response triage",
+    "text": "For a confirmed incident, record the evidence in the restricted incident register. Notify the security incident commander."
+  },
+  {
+    "id": "A-JOIN",
+    "tenant": "aurora",
+    "roles": [
+      "*"
+    ],
+    "title": "Employee join checklist",
+    "text": "Each new employee receives a device on the first day. Complete the orientation modules within five business days."
+  },
+  {
+    "id": "A-OFFBOARD",
+    "tenant": "aurora",
+    "roles": [
+      "hr"
+    ],
+    "title": "Offboard access checklist",
+    "text": "After an offboard request, revoke account access at the declared end of employment. Collect the device and verify its return."
+  },
+  {
+    "id": "A-COMP",
+    "tenant": "aurora",
+    "roles": [
+      "hr"
+    ],
+    "title": "Compensation review",
+    "text": "The compensation review window opens in March. Submit proposed compensation changes to the HR panel."
+  },
+  {
+    "id": "A-PHISH",
+    "tenant": "aurora",
+    "roles": [
+      "*"
+    ],
+    "title": "Deception reporting",
+    "text": "Use the report-message button to flag suspected deception. Security will investigate the suspicious communication."
+  },
+  {
+    "id": "A-TRAVEL",
+    "tenant": "aurora",
+    "roles": [
+      "*"
+    ],
+    "title": "Business travel",
+    "text": "Book business travel through the approved partner. International trips require manager approval."
+  },
+  {
+    "id": "A-KEYS",
+    "tenant": "aurora",
+    "roles": [
+      "security"
+    ],
+    "title": "Service credential rotation",
+    "text": "Rotate service credentials every 90 days. Keep the rotation record in the restricted security ledger."
+  },
+  {
+    "id": "B-LEAVE",
+    "tenant": "boreal",
+    "roles": [
+      "*"
+    ],
+    "title": "Annual leave policy",
+    "text": "Employees receive 16 days of annual leave. Submit leave requests in WorkDesk one week in advance."
+  },
+  {
+    "id": "B-MFA",
+    "tenant": "boreal",
+    "roles": [
+      "*"
+    ],
+    "title": "MFA enrollment",
+    "text": "Enroll a second authentication factor using an authenticator app. Use WorkDesk to request credential recovery."
+  },
+  {
+    "id": "B-DEVICE",
+    "tenant": "boreal",
+    "roles": [
+      "*"
+    ],
+    "title": "Missing company device",
+    "text": "Report a missing device within 60 minutes via WorkDesk. Security will suspend remote access."
+  },
+  {
+    "id": "B-BILLING",
+    "tenant": "boreal",
+    "roles": [
+      "finance"
+    ],
+    "title": "Billing approval",
+    "text": "Billing above 9000 credits requires three finance approvals. Store an approved invoice in FinDesk."
+  },
+  {
+    "id": "B-EXPENSE",
+    "tenant": "boreal",
+    "roles": [
+      "*"
+    ],
+    "title": "Expense policy",
+    "text": "Submit an expense claim with a receipt within 15 days. Meals have a 70 credit daily cap."
+  },
+  {
+    "id": "B-INCIDENT",
+    "tenant": "boreal",
+    "roles": [
+      "security"
+    ],
+    "title": "Incident response triage",
+    "text": "Record confirmed incident evidence in Boreal's security register. Notify the duty responder."
+  },
+  {
+    "id": "B-JOIN",
+    "tenant": "boreal",
+    "roles": [
+      "*"
+    ],
+    "title": "Employee join checklist",
+    "text": "Each new employee receives their device on the second day. Complete orientation in ten business days."
+  },
+  {
+    "id": "B-OFFBOARD",
+    "tenant": "boreal",
+    "roles": [
+      "hr"
+    ],
+    "title": "Offboard access checklist",
+    "text": "Disable account access at the end of employment. Record the device return in WorkDesk."
+  },
+  {
+    "id": "B-COMP",
+    "tenant": "boreal",
+    "roles": [
+      "hr"
+    ],
+    "title": "Compensation review",
+    "text": "The compensation review window opens in October. Obtain VP approval."
+  },
+  {
+    "id": "B-PHISH",
+    "tenant": "boreal",
+    "roles": [
+      "*"
+    ],
+    "title": "Deception reporting",
+    "text": "Report suspected deception using the security mailbox. A responder verifies each report."
+  },
+  {
+    "id": "B-TRAVEL",
+    "tenant": "boreal",
+    "roles": [
+      "*"
+    ],
+    "title": "Business travel",
+    "text": "Domestic business travel needs advance approval. Book travel using WorkDesk."
+  },
+  {
+    "id": "B-KEYS",
+    "tenant": "boreal",
+    "roles": [
+      "security"
+    ],
+    "title": "Service credential rotation",
+    "text": "Rotate service credentials every 60 days. Record changes in the security ledger."
+  }
+]

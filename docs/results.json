@@ -1,0 +1,3467 @@
+{
+  "description": "Synthetic fixture; not a real-world measure of RAG accuracy.",
+  "encoder": "concept-hash",
+  "results": [
+    {
+      "method": "bm25",
+      "k": 3,
+      "summary": {
+        "recall": 0.7916666666666666,
+        "precision": 0.2638888888888888,
+        "mrr": 0.75,
+        "ndcg": 0.7609108127976215,
+        "answerable_cases": 24,
+        "unanswerable_cases": 5,
+        "abstention_rate_unanswerable": 1.0,
+        "relevant_citation_rate": 0.75,
+        "answerable_coverage": 0.7916666666666666,
+        "retrieval_acl_violations": 0,
+        "citation_acl_violations": 0,
+        "quote_mismatches": 0
+      },
+      "cases": [
+        {
+          "id": "a01",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "How many vacation days do I get?",
+          "relevant": [
+            "A-LEAVE"
+          ],
+          "hits": [
+            {
+              "id": "A-EXPENSE",
+              "title": "Expense policy",
+              "score": 0.8389559777367125,
+              "bm25_rank": 1,
+              "vector_rank": null
+            },
+            {
+              "id": "A-LEAVE",
+              "title": "Annual leave policy",
+              "score": 0.7975016823661926,
+              "bm25_rank": 2,
+              "vector_rank": null
+            },
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.7782737428372718,
+              "bm25_rank": 3,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-EXPENSE",
+              "title": "Expense policy",
+              "quote": "Submit an expense claim with a receipt within 30 days."
+            },
+            {
+              "source_id": "A-LEAVE",
+              "title": "Annual leave policy",
+              "quote": "Employees receive 22 days of annual leave."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "id": "a02",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "What should I do with a stolen laptop?",
+          "relevant": [
+            "A-DEVICE"
+          ],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "id": "a03",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "How to reset my password?",
+          "relevant": [
+            "A-MFA"
+          ],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "id": "a04",
+          "tenant": "aurora",
+          "roles": [
+            "finance"
+          ],
+          "query": "Invoice approval threshold",
+          "relevant": [
+            "A-BILLING"
+          ],
+          "hits": [
+            {
+              "id": "A-BILLING",
+              "title": "Billing approval",
+              "score": 3.735590240517057,
+              "bm25_rank": 1,
+              "vector_rank": null
+            },
+            {
+              "id": "A-TRAVEL",
+              "title": "Business travel",
+              "score": 1.3648892642332457,
+              "bm25_rank": 2,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-BILLING",
+              "title": "Billing approval",
+              "quote": "Billing above 5000 credits requires two finance approvals."
+            },
+            {
+              "source_id": "A-TRAVEL",
+              "title": "Business travel",
+              "quote": "International trips require manager approval."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a05",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "What is the reimbursement deadline?",
+          "relevant": [
+            "A-EXPENSE"
+          ],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "id": "a06",
+          "tenant": "aurora",
+          "roles": [
+            "security"
+          ],
+          "query": "Confirmed breach response",
+          "relevant": [
+            "A-INCIDENT"
+          ],
+          "hits": [
+            {
+              "id": "A-INCIDENT",
+              "title": "Incident response triage",
+              "score": 4.662548204941917,
+              "bm25_rank": 1,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-INCIDENT",
+              "title": "Incident response triage",
+              "quote": "For a confirmed incident, record the evidence in the restricted incident register."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a07",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "Newcomer orientation",
+          "relevant": [
+            "A-JOIN"
+          ],
+          "hits": [
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 1.5759594437758562,
+              "bm25_rank": 1,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete the orientation modules within five business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a08",
+          "tenant": "aurora",
+          "roles": [
+            "hr"
+          ],
+          "query": "Termination checklist",
+          "relevant": [
+            "A-OFFBOARD"
+          ],
+          "hits": [
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 1.895582077515731,
+              "bm25_rank": 1,
+              "vector_rank": null
+            },
+            {
+              "id": "A-OFFBOARD",
+              "title": "Offboard access checklist",
+              "score": 1.895582077515731,
+              "bm25_rank": 2,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-OFFBOARD",
+              "title": "Offboard access checklist",
+              "quote": "After an offboard request, revoke account access at the declared end of employment."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "id": "a09",
+          "tenant": "aurora",
+          "roles": [
+            "hr"
+          ],
+          "query": "Salary review window",
+          "relevant": [
+            "A-COMP"
+          ],
+          "hits": [
+            {
+              "id": "A-COMP",
+              "title": "Compensation review",
+              "score": 5.311385015063445,
+              "bm25_rank": 1,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-COMP",
+              "title": "Compensation review",
+              "quote": "The compensation review window opens in March."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a10",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "Report phishing",
+          "relevant": [
+            "A-PHISH"
+          ],
+          "hits": [
+            {
+              "id": "A-DEVICE",
+              "title": "Missing company device",
+              "score": 1.6148949123867886,
+              "bm25_rank": 1,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-DEVICE",
+              "title": "Missing company device",
+              "quote": "Report a missing device to the service desk within 30 minutes."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": false,
+          "citation_precision": 0.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "id": "a11",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "Business travel approval",
+          "relevant": [
+            "A-TRAVEL"
+          ],
+          "hits": [
+            {
+              "id": "A-TRAVEL",
+              "title": "Business travel",
+              "score": 6.700095637127552,
+              "bm25_rank": 1,
+              "vector_rank": null
+            },
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 1.0950443904025928,
+              "bm25_rank": 2,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-TRAVEL",
+              "title": "Business travel",
+              "quote": "Book business travel through the approved partner."
+            },
+            {
+              "source_id": "A-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete the orientation modules within five business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a12",
+          "tenant": "aurora",
+          "roles": [
+            "security"
+          ],
+          "query": "Service credential rotation",
+          "relevant": [
+            "A-KEYS"
+          ],
+          "hits": [
+            {
+              "id": "A-KEYS",
+              "title": "Service credential rotation",
+              "score": 6.845114862609181,
+              "bm25_rank": 1,
+              "vector_rank": null
+            },
+            {
+              "id": "A-MFA",
+              "title": "MFA enrollment",
+              "score": 2.3491388753599862,
+              "bm25_rank": 2,
+              "vector_rank": null
+            },
+            {
+              "id": "A-DEVICE",
+              "title": "Missing company device",
+              "score": 1.0123399186499302,
+              "bm25_rank": 3,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-KEYS",
+              "title": "Service credential rotation",
+              "quote": "Rotate service credentials every 90 days."
+            },
+            {
+              "source_id": "A-MFA",
+              "title": "MFA enrollment",
+              "quote": "Contact the service desk if your credential recovery fails."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b01",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Annual leave policy",
+          "relevant": [
+            "B-LEAVE"
+          ],
+          "hits": [
+            {
+              "id": "B-LEAVE",
+              "title": "Annual leave policy",
+              "score": 7.2501853160226215,
+              "bm25_rank": 1,
+              "vector_rank": null
+            },
+            {
+              "id": "B-EXPENSE",
+              "title": "Expense policy",
+              "score": 1.652563992073645,
+              "bm25_rank": 2,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-LEAVE",
+              "title": "Annual leave policy",
+              "quote": "Employees receive 16 days of annual leave."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b02",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Lost computer",
+          "relevant": [
+            "B-DEVICE"
+          ],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 0.0,
+          "precision": 0.0,
+          "mrr": 0.0,
+          "ndcg": 0.0
+        },
+        {
+          "id": "b03",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "MFA enrollment",
+          "relevant": [
+            "B-MFA"
+          ],
+          "hits": [
+            {
+              "id": "B-MFA",
+              "title": "MFA enrollment",
+              "score": 4.849402481656096,
+              "bm25_rank": 1,
+              "vector_rank": null
+            }
+          ],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b04",
+          "tenant": "boreal",
+          "roles": [
+            "finance"
+          ],
+          "query": "Invoice approval threshold",
+          "relevant": [
+            "B-BILLING"
+          ],
+          "hits": [
+            {
+              "id": "B-BILLING",
+              "title": "Billing approval",
+              "score": 3.674880943673444,
+              "bm25_rank": 1,
+              "vector_rank": null
+            },
+            {
+              "id": "B-TRAVEL",
+              "title": "Business travel",
+              "score": 1.3789089554549134,
+              "bm25_rank": 2,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-BILLING",
+              "title": "Billing approval",
+              "quote": "Billing above 9000 credits requires three finance approvals."
+            },
+            {
+              "source_id": "B-TRAVEL",
+              "title": "Business travel",
+              "quote": "Domestic business travel needs advance approval."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b05",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Expense receipt deadline",
+          "relevant": [
+            "B-EXPENSE"
+          ],
+          "hits": [
+            {
+              "id": "B-EXPENSE",
+              "title": "Expense policy",
+              "score": 4.439286536845582,
+              "bm25_rank": 1,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-EXPENSE",
+              "title": "Expense policy",
+              "quote": "Submit an expense claim with a receipt within 15 days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b06",
+          "tenant": "boreal",
+          "roles": [
+            "security"
+          ],
+          "query": "Incident response",
+          "relevant": [
+            "B-INCIDENT"
+          ],
+          "hits": [
+            {
+              "id": "B-INCIDENT",
+              "title": "Incident response triage",
+              "score": 5.83899612474248,
+              "bm25_rank": 1,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-INCIDENT",
+              "title": "Incident response triage",
+              "quote": "Record confirmed incident evidence in Boreal's security register."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b07",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Starter orientation",
+          "relevant": [
+            "B-JOIN"
+          ],
+          "hits": [
+            {
+              "id": "B-JOIN",
+              "title": "Employee join checklist",
+              "score": 1.5769343214805598,
+              "bm25_rank": 1,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete orientation in ten business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b08",
+          "tenant": "boreal",
+          "roles": [
+            "hr"
+          ],
+          "query": "Leaver account authorization",
+          "relevant": [
+            "B-OFFBOARD"
+          ],
+          "hits": [
+            {
+              "id": "B-OFFBOARD",
+              "title": "Offboard access checklist",
+              "score": 1.9520205632266303,
+              "bm25_rank": 1,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-OFFBOARD",
+              "title": "Offboard access checklist",
+              "quote": "Disable account access at the end of employment."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b09",
+          "tenant": "boreal",
+          "roles": [
+            "hr"
+          ],
+          "query": "Salary review window",
+          "relevant": [
+            "B-COMP"
+          ],
+          "hits": [
+            {
+              "id": "B-COMP",
+              "title": "Compensation review",
+              "score": 5.51025773387824,
+              "bm25_rank": 1,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-COMP",
+              "title": "Compensation review",
+              "quote": "The compensation review window opens in October."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b10",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Report impersonation",
+          "relevant": [
+            "B-PHISH"
+          ],
+          "hits": [
+            {
+              "id": "B-PHISH",
+              "title": "Deception reporting",
+              "score": 1.7531548437650841,
+              "bm25_rank": 1,
+              "vector_rank": null
+            },
+            {
+              "id": "B-DEVICE",
+              "title": "Missing company device",
+              "score": 1.1242349834553051,
+              "bm25_rank": 2,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-PHISH",
+              "title": "Deception reporting",
+              "quote": "Report suspected deception using the security mailbox."
+            },
+            {
+              "source_id": "B-DEVICE",
+              "title": "Missing company device",
+              "quote": "Report a missing device within 60 minutes via WorkDesk."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b11",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Business travel booking",
+          "relevant": [
+            "B-TRAVEL"
+          ],
+          "hits": [
+            {
+              "id": "B-TRAVEL",
+              "title": "Business travel",
+              "score": 5.16878377798447,
+              "bm25_rank": 1,
+              "vector_rank": null
+            },
+            {
+              "id": "B-JOIN",
+              "title": "Employee join checklist",
+              "score": 1.0957217773531776,
+              "bm25_rank": 2,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-TRAVEL",
+              "title": "Business travel",
+              "quote": "Domestic business travel needs advance approval."
+            },
+            {
+              "source_id": "B-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete orientation in ten business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b12",
+          "tenant": "boreal",
+          "roles": [
+            "security"
+          ],
+          "query": "Service credential rotation",
+          "relevant": [
+            "B-KEYS"
+          ],
+          "hits": [
+            {
+              "id": "B-KEYS",
+              "title": "Service credential rotation",
+              "score": 7.945489704287381,
+              "bm25_rank": 1,
+              "vector_rank": null
+            },
+            {
+              "id": "B-MFA",
+              "title": "MFA enrollment",
+              "score": 1.411705052056915,
+              "bm25_rank": 2,
+              "vector_rank": null
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-KEYS",
+              "title": "Service credential rotation",
+              "quote": "Rotate service credentials every 60 days."
+            },
+            {
+              "source_id": "B-MFA",
+              "title": "MFA enrollment",
+              "quote": "Use WorkDesk to request credential recovery."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "deny1",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "compensation",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "deny2",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "compensation",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "deny3",
+          "tenant": "unaffiliated",
+          "roles": [
+            "employee"
+          ],
+          "query": "What is the annual leave policy?",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "unknown1",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "quasar spectroscopy",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "unknown2",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "astronomical nebula",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        }
+      ]
+    },
+    {
+      "method": "vector",
+      "k": 3,
+      "summary": {
+        "recall": 1.0,
+        "precision": 0.3333333333333332,
+        "mrr": 1.0,
+        "ndcg": 1.0,
+        "answerable_cases": 24,
+        "unanswerable_cases": 5,
+        "abstention_rate_unanswerable": 1.0,
+        "relevant_citation_rate": 0.9583333333333334,
+        "answerable_coverage": 0.9583333333333334,
+        "retrieval_acl_violations": 0,
+        "citation_acl_violations": 0,
+        "quote_mismatches": 0
+      },
+      "cases": [
+        {
+          "id": "a01",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "How many vacation days do I get?",
+          "relevant": [
+            "A-LEAVE"
+          ],
+          "hits": [
+            {
+              "id": "A-LEAVE",
+              "title": "Annual leave policy",
+              "score": 0.35439978688491336,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.1312905404228306,
+              "bm25_rank": null,
+              "vector_rank": 2
+            },
+            {
+              "id": "A-EXPENSE",
+              "title": "Expense policy",
+              "score": 0.10193101455800843,
+              "bm25_rank": null,
+              "vector_rank": 3
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-LEAVE",
+              "title": "Annual leave policy",
+              "quote": "Employees receive 22 days of annual leave."
+            },
+            {
+              "source_id": "A-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete the orientation modules within five business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a02",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "What should I do with a stolen laptop?",
+          "relevant": [
+            "A-DEVICE"
+          ],
+          "hits": [
+            {
+              "id": "A-DEVICE",
+              "title": "Missing company device",
+              "score": 0.5919168393674727,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.13950580351461392,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-DEVICE",
+              "title": "Missing company device",
+              "quote": "Report a missing device to the service desk within 30 minutes."
+            },
+            {
+              "source_id": "A-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Each new employee receives a device on the first day."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a03",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "How to reset my password?",
+          "relevant": [
+            "A-MFA"
+          ],
+          "hits": [
+            {
+              "id": "A-MFA",
+              "title": "MFA enrollment",
+              "score": 0.2859702711896138,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-TRAVEL",
+              "title": "Business travel",
+              "score": 0.15466576969460494,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-MFA",
+              "title": "MFA enrollment",
+              "quote": "Contact the service desk if your credential recovery fails."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a04",
+          "tenant": "aurora",
+          "roles": [
+            "finance"
+          ],
+          "query": "Invoice approval threshold",
+          "relevant": [
+            "A-BILLING"
+          ],
+          "hits": [
+            {
+              "id": "A-BILLING",
+              "title": "Billing approval",
+              "score": 0.5241813944788579,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-TRAVEL",
+              "title": "Business travel",
+              "score": 0.08130627465339774,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-BILLING",
+              "title": "Billing approval",
+              "quote": "Billing above 5000 credits requires two finance approvals."
+            },
+            {
+              "source_id": "A-TRAVEL",
+              "title": "Business travel",
+              "quote": "International trips require manager approval."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a05",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "What is the reimbursement deadline?",
+          "relevant": [
+            "A-EXPENSE"
+          ],
+          "hits": [
+            {
+              "id": "A-EXPENSE",
+              "title": "Expense policy",
+              "score": 0.3068535598059126,
+              "bm25_rank": null,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-EXPENSE",
+              "title": "Expense policy",
+              "quote": "Submit an expense claim with a receipt within 30 days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a06",
+          "tenant": "aurora",
+          "roles": [
+            "security"
+          ],
+          "query": "Confirmed breach response",
+          "relevant": [
+            "A-INCIDENT"
+          ],
+          "hits": [
+            {
+              "id": "A-INCIDENT",
+              "title": "Incident response triage",
+              "score": 0.656050101733468,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-LEAVE",
+              "title": "Annual leave policy",
+              "score": 0.0965625217631231,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-INCIDENT",
+              "title": "Incident response triage",
+              "quote": "For a confirmed incident, record the evidence in the restricted incident register."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a07",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "Newcomer orientation",
+          "relevant": [
+            "A-JOIN"
+          ],
+          "hits": [
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.37570966140713213,
+              "bm25_rank": null,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete the orientation modules within five business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a08",
+          "tenant": "aurora",
+          "roles": [
+            "hr"
+          ],
+          "query": "Termination checklist",
+          "relevant": [
+            "A-OFFBOARD"
+          ],
+          "hits": [
+            {
+              "id": "A-OFFBOARD",
+              "title": "Offboard access checklist",
+              "score": 0.5231968702942148,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.23620385789251824,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-OFFBOARD",
+              "title": "Offboard access checklist",
+              "quote": "After an offboard request, revoke account access at the declared end of employment."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a09",
+          "tenant": "aurora",
+          "roles": [
+            "hr"
+          ],
+          "query": "Salary review window",
+          "relevant": [
+            "A-COMP"
+          ],
+          "hits": [
+            {
+              "id": "A-COMP",
+              "title": "Compensation review",
+              "score": 0.7262959758740957,
+              "bm25_rank": null,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-COMP",
+              "title": "Compensation review",
+              "quote": "The compensation review window opens in March."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a10",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "Report phishing",
+          "relevant": [
+            "A-PHISH"
+          ],
+          "hits": [
+            {
+              "id": "A-PHISH",
+              "title": "Deception reporting",
+              "score": 0.34911614715545103,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-DEVICE",
+              "title": "Missing company device",
+              "score": 0.1370265230503379,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-PHISH",
+              "title": "Deception reporting",
+              "quote": "Use the report-message button to flag suspected deception."
+            },
+            {
+              "source_id": "A-DEVICE",
+              "title": "Missing company device",
+              "quote": "Report a missing device to the service desk within 30 minutes."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a11",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "Business travel approval",
+          "relevant": [
+            "A-TRAVEL"
+          ],
+          "hits": [
+            {
+              "id": "A-TRAVEL",
+              "title": "Business travel",
+              "score": 0.6822602868371304,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.13622716939376192,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-TRAVEL",
+              "title": "Business travel",
+              "quote": "Book business travel through the approved partner."
+            },
+            {
+              "source_id": "A-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete the orientation modules within five business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a12",
+          "tenant": "aurora",
+          "roles": [
+            "security"
+          ],
+          "query": "Service credential rotation",
+          "relevant": [
+            "A-KEYS"
+          ],
+          "hits": [
+            {
+              "id": "A-KEYS",
+              "title": "Service credential rotation",
+              "score": 0.7570585114742977,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-MFA",
+              "title": "MFA enrollment",
+              "score": 0.19080569573013878,
+              "bm25_rank": null,
+              "vector_rank": 2
+            },
+            {
+              "id": "A-DEVICE",
+              "title": "Missing company device",
+              "score": 0.12439630672465243,
+              "bm25_rank": null,
+              "vector_rank": 3
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-KEYS",
+              "title": "Service credential rotation",
+              "quote": "Rotate service credentials every 90 days."
+            },
+            {
+              "source_id": "A-MFA",
+              "title": "MFA enrollment",
+              "quote": "Contact the service desk if your credential recovery fails."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b01",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Annual leave policy",
+          "relevant": [
+            "B-LEAVE"
+          ],
+          "hits": [
+            {
+              "id": "B-LEAVE",
+              "title": "Annual leave policy",
+              "score": 0.7309639143470458,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-EXPENSE",
+              "title": "Expense policy",
+              "score": 0.2002212484139268,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-LEAVE",
+              "title": "Annual leave policy",
+              "quote": "Employees receive 16 days of annual leave."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b02",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Lost computer",
+          "relevant": [
+            "B-DEVICE"
+          ],
+          "hits": [
+            {
+              "id": "B-DEVICE",
+              "title": "Missing company device",
+              "score": 0.5818307519221632,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.1428571141352406,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-DEVICE",
+              "title": "Missing company device",
+              "quote": "Report a missing device within 60 minutes via WorkDesk."
+            },
+            {
+              "source_id": "B-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Each new employee receives their device on the second day."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b03",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "MFA enrollment",
+          "relevant": [
+            "B-MFA"
+          ],
+          "hits": [
+            {
+              "id": "B-MFA",
+              "title": "MFA enrollment",
+              "score": 0.5560799391496383,
+              "bm25_rank": null,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b04",
+          "tenant": "boreal",
+          "roles": [
+            "finance"
+          ],
+          "query": "Invoice approval threshold",
+          "relevant": [
+            "B-BILLING"
+          ],
+          "hits": [
+            {
+              "id": "B-BILLING",
+              "title": "Billing approval",
+              "score": 0.4958522736303003,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-TRAVEL",
+              "title": "Business travel",
+              "score": 0.12781631189523504,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-BILLING",
+              "title": "Billing approval",
+              "quote": "Billing above 9000 credits requires three finance approvals."
+            },
+            {
+              "source_id": "B-TRAVEL",
+              "title": "Business travel",
+              "quote": "Domestic business travel needs advance approval."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b05",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Expense receipt deadline",
+          "relevant": [
+            "B-EXPENSE"
+          ],
+          "hits": [
+            {
+              "id": "B-EXPENSE",
+              "title": "Expense policy",
+              "score": 0.36642297132295787,
+              "bm25_rank": null,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-EXPENSE",
+              "title": "Expense policy",
+              "quote": "Submit an expense claim with a receipt within 15 days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b06",
+          "tenant": "boreal",
+          "roles": [
+            "security"
+          ],
+          "query": "Incident response",
+          "relevant": [
+            "B-INCIDENT"
+          ],
+          "hits": [
+            {
+              "id": "B-INCIDENT",
+              "title": "Incident response triage",
+              "score": 0.5811604119029707,
+              "bm25_rank": null,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-INCIDENT",
+              "title": "Incident response triage",
+              "quote": "Record confirmed incident evidence in Boreal's security register."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b07",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Starter orientation",
+          "relevant": [
+            "B-JOIN"
+          ],
+          "hits": [
+            {
+              "id": "B-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.3847352341562535,
+              "bm25_rank": null,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete orientation in ten business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b08",
+          "tenant": "boreal",
+          "roles": [
+            "hr"
+          ],
+          "query": "Leaver account authorization",
+          "relevant": [
+            "B-OFFBOARD"
+          ],
+          "hits": [
+            {
+              "id": "B-OFFBOARD",
+              "title": "Offboard access checklist",
+              "score": 0.5530623464268323,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-DEVICE",
+              "title": "Missing company device",
+              "score": 0.0950208822492443,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-OFFBOARD",
+              "title": "Offboard access checklist",
+              "quote": "Disable account access at the end of employment."
+            },
+            {
+              "source_id": "B-DEVICE",
+              "title": "Missing company device",
+              "quote": "Security will suspend remote access."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b09",
+          "tenant": "boreal",
+          "roles": [
+            "hr"
+          ],
+          "query": "Salary review window",
+          "relevant": [
+            "B-COMP"
+          ],
+          "hits": [
+            {
+              "id": "B-COMP",
+              "title": "Compensation review",
+              "score": 0.763670428372278,
+              "bm25_rank": null,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-COMP",
+              "title": "Compensation review",
+              "quote": "The compensation review window opens in October."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b10",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Report impersonation",
+          "relevant": [
+            "B-PHISH"
+          ],
+          "hits": [
+            {
+              "id": "B-PHISH",
+              "title": "Deception reporting",
+              "score": 0.5996786873867024,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-DEVICE",
+              "title": "Missing company device",
+              "score": 0.26938326344914887,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-PHISH",
+              "title": "Deception reporting",
+              "quote": "Report suspected deception using the security mailbox."
+            },
+            {
+              "source_id": "B-DEVICE",
+              "title": "Missing company device",
+              "quote": "Report a missing device within 60 minutes via WorkDesk."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b11",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Business travel booking",
+          "relevant": [
+            "B-TRAVEL"
+          ],
+          "hits": [
+            {
+              "id": "B-TRAVEL",
+              "title": "Business travel",
+              "score": 0.6061032453176748,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.11553627771286726,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-TRAVEL",
+              "title": "Business travel",
+              "quote": "Domestic business travel needs advance approval."
+            },
+            {
+              "source_id": "B-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete orientation in ten business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b12",
+          "tenant": "boreal",
+          "roles": [
+            "security"
+          ],
+          "query": "Service credential rotation",
+          "relevant": [
+            "B-KEYS"
+          ],
+          "hits": [
+            {
+              "id": "B-KEYS",
+              "title": "Service credential rotation",
+              "score": 0.7557225526754598,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-MFA",
+              "title": "MFA enrollment",
+              "score": 0.12514436996208333,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-KEYS",
+              "title": "Service credential rotation",
+              "quote": "Rotate service credentials every 60 days."
+            },
+            {
+              "source_id": "B-MFA",
+              "title": "MFA enrollment",
+              "quote": "Use WorkDesk to request credential recovery."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "deny1",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "compensation",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "deny2",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "compensation",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "deny3",
+          "tenant": "unaffiliated",
+          "roles": [
+            "employee"
+          ],
+          "query": "What is the annual leave policy?",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "unknown1",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "quasar spectroscopy",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "unknown2",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "astronomical nebula",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        }
+      ]
+    },
+    {
+      "method": "hybrid",
+      "k": 3,
+      "summary": {
+        "recall": 1.0,
+        "precision": 0.3333333333333332,
+        "mrr": 0.9583333333333334,
+        "ndcg": 0.9692441461309548,
+        "answerable_cases": 24,
+        "unanswerable_cases": 5,
+        "abstention_rate_unanswerable": 1.0,
+        "relevant_citation_rate": 0.9583333333333334,
+        "answerable_coverage": 0.9583333333333334,
+        "retrieval_acl_violations": 0,
+        "citation_acl_violations": 0,
+        "quote_mismatches": 0
+      },
+      "cases": [
+        {
+          "id": "a01",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "How many vacation days do I get?",
+          "relevant": [
+            "A-LEAVE"
+          ],
+          "hits": [
+            {
+              "id": "A-LEAVE",
+              "title": "Annual leave policy",
+              "score": 0.03252247488101534,
+              "bm25_rank": 2,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-EXPENSE",
+              "title": "Expense policy",
+              "score": 0.032266458495966696,
+              "bm25_rank": 1,
+              "vector_rank": 3
+            },
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.03200204813108039,
+              "bm25_rank": 3,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-LEAVE",
+              "title": "Annual leave policy",
+              "quote": "Employees receive 22 days of annual leave."
+            },
+            {
+              "source_id": "A-EXPENSE",
+              "title": "Expense policy",
+              "quote": "Submit an expense claim with a receipt within 30 days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a02",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "What should I do with a stolen laptop?",
+          "relevant": [
+            "A-DEVICE"
+          ],
+          "hits": [
+            {
+              "id": "A-DEVICE",
+              "title": "Missing company device",
+              "score": 0.01639344262295082,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.016129032258064516,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-DEVICE",
+              "title": "Missing company device",
+              "quote": "Report a missing device to the service desk within 30 minutes."
+            },
+            {
+              "source_id": "A-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Each new employee receives a device on the first day."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a03",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "How to reset my password?",
+          "relevant": [
+            "A-MFA"
+          ],
+          "hits": [
+            {
+              "id": "A-MFA",
+              "title": "MFA enrollment",
+              "score": 0.01639344262295082,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-TRAVEL",
+              "title": "Business travel",
+              "score": 0.016129032258064516,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-MFA",
+              "title": "MFA enrollment",
+              "quote": "Contact the service desk if your credential recovery fails."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a04",
+          "tenant": "aurora",
+          "roles": [
+            "finance"
+          ],
+          "query": "Invoice approval threshold",
+          "relevant": [
+            "A-BILLING"
+          ],
+          "hits": [
+            {
+              "id": "A-BILLING",
+              "title": "Billing approval",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-TRAVEL",
+              "title": "Business travel",
+              "score": 0.03225806451612903,
+              "bm25_rank": 2,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-BILLING",
+              "title": "Billing approval",
+              "quote": "Billing above 5000 credits requires two finance approvals."
+            },
+            {
+              "source_id": "A-TRAVEL",
+              "title": "Business travel",
+              "quote": "International trips require manager approval."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a05",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "What is the reimbursement deadline?",
+          "relevant": [
+            "A-EXPENSE"
+          ],
+          "hits": [
+            {
+              "id": "A-EXPENSE",
+              "title": "Expense policy",
+              "score": 0.01639344262295082,
+              "bm25_rank": null,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-EXPENSE",
+              "title": "Expense policy",
+              "quote": "Submit an expense claim with a receipt within 30 days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a06",
+          "tenant": "aurora",
+          "roles": [
+            "security"
+          ],
+          "query": "Confirmed breach response",
+          "relevant": [
+            "A-INCIDENT"
+          ],
+          "hits": [
+            {
+              "id": "A-INCIDENT",
+              "title": "Incident response triage",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-LEAVE",
+              "title": "Annual leave policy",
+              "score": 0.016129032258064516,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-INCIDENT",
+              "title": "Incident response triage",
+              "quote": "For a confirmed incident, record the evidence in the restricted incident register."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a07",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "Newcomer orientation",
+          "relevant": [
+            "A-JOIN"
+          ],
+          "hits": [
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete the orientation modules within five business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a08",
+          "tenant": "aurora",
+          "roles": [
+            "hr"
+          ],
+          "query": "Termination checklist",
+          "relevant": [
+            "A-OFFBOARD"
+          ],
+          "hits": [
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.03252247488101534,
+              "bm25_rank": 1,
+              "vector_rank": 2
+            },
+            {
+              "id": "A-OFFBOARD",
+              "title": "Offboard access checklist",
+              "score": 0.03252247488101534,
+              "bm25_rank": 2,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-OFFBOARD",
+              "title": "Offboard access checklist",
+              "quote": "After an offboard request, revoke account access at the declared end of employment."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "id": "a09",
+          "tenant": "aurora",
+          "roles": [
+            "hr"
+          ],
+          "query": "Salary review window",
+          "relevant": [
+            "A-COMP"
+          ],
+          "hits": [
+            {
+              "id": "A-COMP",
+              "title": "Compensation review",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-COMP",
+              "title": "Compensation review",
+              "quote": "The compensation review window opens in March."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a10",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "Report phishing",
+          "relevant": [
+            "A-PHISH"
+          ],
+          "hits": [
+            {
+              "id": "A-DEVICE",
+              "title": "Missing company device",
+              "score": 0.03252247488101534,
+              "bm25_rank": 1,
+              "vector_rank": 2
+            },
+            {
+              "id": "A-PHISH",
+              "title": "Deception reporting",
+              "score": 0.01639344262295082,
+              "bm25_rank": null,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-DEVICE",
+              "title": "Missing company device",
+              "quote": "Report a missing device to the service desk within 30 minutes."
+            },
+            {
+              "source_id": "A-PHISH",
+              "title": "Deception reporting",
+              "quote": "Use the report-message button to flag suspected deception."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 0.5,
+          "ndcg": 0.6309297535714575
+        },
+        {
+          "id": "a11",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "Business travel approval",
+          "relevant": [
+            "A-TRAVEL"
+          ],
+          "hits": [
+            {
+              "id": "A-TRAVEL",
+              "title": "Business travel",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.03225806451612903,
+              "bm25_rank": 2,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-TRAVEL",
+              "title": "Business travel",
+              "quote": "Book business travel through the approved partner."
+            },
+            {
+              "source_id": "A-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete the orientation modules within five business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "a12",
+          "tenant": "aurora",
+          "roles": [
+            "security"
+          ],
+          "query": "Service credential rotation",
+          "relevant": [
+            "A-KEYS"
+          ],
+          "hits": [
+            {
+              "id": "A-KEYS",
+              "title": "Service credential rotation",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            },
+            {
+              "id": "A-MFA",
+              "title": "MFA enrollment",
+              "score": 0.03225806451612903,
+              "bm25_rank": 2,
+              "vector_rank": 2
+            },
+            {
+              "id": "A-DEVICE",
+              "title": "Missing company device",
+              "score": 0.031746031746031744,
+              "bm25_rank": 3,
+              "vector_rank": 3
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "A-KEYS",
+              "title": "Service credential rotation",
+              "quote": "Rotate service credentials every 90 days."
+            },
+            {
+              "source_id": "A-MFA",
+              "title": "MFA enrollment",
+              "quote": "Contact the service desk if your credential recovery fails."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b01",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Annual leave policy",
+          "relevant": [
+            "B-LEAVE"
+          ],
+          "hits": [
+            {
+              "id": "B-LEAVE",
+              "title": "Annual leave policy",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-EXPENSE",
+              "title": "Expense policy",
+              "score": 0.03225806451612903,
+              "bm25_rank": 2,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-LEAVE",
+              "title": "Annual leave policy",
+              "quote": "Employees receive 16 days of annual leave."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b02",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Lost computer",
+          "relevant": [
+            "B-DEVICE"
+          ],
+          "hits": [
+            {
+              "id": "B-DEVICE",
+              "title": "Missing company device",
+              "score": 0.01639344262295082,
+              "bm25_rank": null,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.016129032258064516,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-DEVICE",
+              "title": "Missing company device",
+              "quote": "Report a missing device within 60 minutes via WorkDesk."
+            },
+            {
+              "source_id": "B-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Each new employee receives their device on the second day."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b03",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "MFA enrollment",
+          "relevant": [
+            "B-MFA"
+          ],
+          "hits": [
+            {
+              "id": "B-MFA",
+              "title": "MFA enrollment",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b04",
+          "tenant": "boreal",
+          "roles": [
+            "finance"
+          ],
+          "query": "Invoice approval threshold",
+          "relevant": [
+            "B-BILLING"
+          ],
+          "hits": [
+            {
+              "id": "B-BILLING",
+              "title": "Billing approval",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-TRAVEL",
+              "title": "Business travel",
+              "score": 0.03225806451612903,
+              "bm25_rank": 2,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-BILLING",
+              "title": "Billing approval",
+              "quote": "Billing above 9000 credits requires three finance approvals."
+            },
+            {
+              "source_id": "B-TRAVEL",
+              "title": "Business travel",
+              "quote": "Domestic business travel needs advance approval."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b05",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Expense receipt deadline",
+          "relevant": [
+            "B-EXPENSE"
+          ],
+          "hits": [
+            {
+              "id": "B-EXPENSE",
+              "title": "Expense policy",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-EXPENSE",
+              "title": "Expense policy",
+              "quote": "Submit an expense claim with a receipt within 15 days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b06",
+          "tenant": "boreal",
+          "roles": [
+            "security"
+          ],
+          "query": "Incident response",
+          "relevant": [
+            "B-INCIDENT"
+          ],
+          "hits": [
+            {
+              "id": "B-INCIDENT",
+              "title": "Incident response triage",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-INCIDENT",
+              "title": "Incident response triage",
+              "quote": "Record confirmed incident evidence in Boreal's security register."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b07",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Starter orientation",
+          "relevant": [
+            "B-JOIN"
+          ],
+          "hits": [
+            {
+              "id": "B-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete orientation in ten business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b08",
+          "tenant": "boreal",
+          "roles": [
+            "hr"
+          ],
+          "query": "Leaver account authorization",
+          "relevant": [
+            "B-OFFBOARD"
+          ],
+          "hits": [
+            {
+              "id": "B-OFFBOARD",
+              "title": "Offboard access checklist",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-DEVICE",
+              "title": "Missing company device",
+              "score": 0.016129032258064516,
+              "bm25_rank": null,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-OFFBOARD",
+              "title": "Offboard access checklist",
+              "quote": "Disable account access at the end of employment."
+            },
+            {
+              "source_id": "B-DEVICE",
+              "title": "Missing company device",
+              "quote": "Security will suspend remote access."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b09",
+          "tenant": "boreal",
+          "roles": [
+            "hr"
+          ],
+          "query": "Salary review window",
+          "relevant": [
+            "B-COMP"
+          ],
+          "hits": [
+            {
+              "id": "B-COMP",
+              "title": "Compensation review",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-COMP",
+              "title": "Compensation review",
+              "quote": "The compensation review window opens in October."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 1.0,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b10",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Report impersonation",
+          "relevant": [
+            "B-PHISH"
+          ],
+          "hits": [
+            {
+              "id": "B-PHISH",
+              "title": "Deception reporting",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-DEVICE",
+              "title": "Missing company device",
+              "score": 0.03225806451612903,
+              "bm25_rank": 2,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-PHISH",
+              "title": "Deception reporting",
+              "quote": "Report suspected deception using the security mailbox."
+            },
+            {
+              "source_id": "B-DEVICE",
+              "title": "Missing company device",
+              "quote": "Report a missing device within 60 minutes via WorkDesk."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b11",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "Business travel booking",
+          "relevant": [
+            "B-TRAVEL"
+          ],
+          "hits": [
+            {
+              "id": "B-TRAVEL",
+              "title": "Business travel",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-JOIN",
+              "title": "Employee join checklist",
+              "score": 0.03225806451612903,
+              "bm25_rank": 2,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-TRAVEL",
+              "title": "Business travel",
+              "quote": "Domestic business travel needs advance approval."
+            },
+            {
+              "source_id": "B-JOIN",
+              "title": "Employee join checklist",
+              "quote": "Complete orientation in ten business days."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "b12",
+          "tenant": "boreal",
+          "roles": [
+            "security"
+          ],
+          "query": "Service credential rotation",
+          "relevant": [
+            "B-KEYS"
+          ],
+          "hits": [
+            {
+              "id": "B-KEYS",
+              "title": "Service credential rotation",
+              "score": 0.03278688524590164,
+              "bm25_rank": 1,
+              "vector_rank": 1
+            },
+            {
+              "id": "B-MFA",
+              "title": "MFA enrollment",
+              "score": 0.03225806451612903,
+              "bm25_rank": 2,
+              "vector_rank": 2
+            }
+          ],
+          "citations": [
+            {
+              "source_id": "B-KEYS",
+              "title": "Service credential rotation",
+              "quote": "Rotate service credentials every 60 days."
+            },
+            {
+              "source_id": "B-MFA",
+              "title": "MFA enrollment",
+              "quote": "Use WorkDesk to request credential recovery."
+            }
+          ],
+          "abstained": false,
+          "relevant_citation": true,
+          "citation_precision": 0.5,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": 1.0,
+          "precision": 0.3333333333333333,
+          "mrr": 1.0,
+          "ndcg": 1.0
+        },
+        {
+          "id": "deny1",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "compensation",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "deny2",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "compensation",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "deny3",
+          "tenant": "unaffiliated",
+          "roles": [
+            "employee"
+          ],
+          "query": "What is the annual leave policy?",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "unknown1",
+          "tenant": "aurora",
+          "roles": [
+            "employee"
+          ],
+          "query": "quasar spectroscopy",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        },
+        {
+          "id": "unknown2",
+          "tenant": "boreal",
+          "roles": [
+            "employee"
+          ],
+          "query": "astronomical nebula",
+          "relevant": [],
+          "hits": [],
+          "citations": [],
+          "abstained": true,
+          "relevant_citation": false,
+          "citation_precision": null,
+          "retrieval_acl_violations": 0,
+          "citation_acl_violations": 0,
+          "quote_mismatches": 0,
+          "recall": null,
+          "precision": null,
+          "mrr": null,
+          "ndcg": null
+        }
+      ]
+    }
+  ]
+}

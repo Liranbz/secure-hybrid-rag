@@ -1,0 +1,311 @@
+[
+  {
+    "id": "a01",
+    "tenant": "aurora",
+    "roles": [
+      "employee"
+    ],
+    "query": "How many vacation days do I get?",
+    "relevant_ids": [
+      "A-LEAVE"
+    ]
+  },
+  {
+    "id": "a02",
+    "tenant": "aurora",
+    "roles": [
+      "employee"
+    ],
+    "query": "What should I do with a stolen laptop?",
+    "relevant_ids": [
+      "A-DEVICE"
+    ]
+  },
+  {
+    "id": "a03",
+    "tenant": "aurora",
+    "roles": [
+      "employee"
+    ],
+    "query": "How to reset my password?",
+    "relevant_ids": [
+      "A-MFA"
+    ]
+  },
+  {
+    "id": "a04",
+    "tenant": "aurora",
+    "roles": [
+      "finance"
+    ],
+    "query": "Invoice approval threshold",
+    "relevant_ids": [
+      "A-BILLING"
+    ]
+  },
+  {
+    "id": "a05",
+    "tenant": "aurora",
+    "roles": [
+      "employee"
+    ],
+    "query": "What is the reimbursement deadline?",
+    "relevant_ids": [
+      "A-EXPENSE"
+    ]
+  },
+  {
+    "id": "a06",
+    "tenant": "aurora",
+    "roles": [
+      "security"
+    ],
+    "query": "Confirmed breach response",
+    "relevant_ids": [
+      "A-INCIDENT"
+    ]
+  },
+  {
+    "id": "a07",
+    "tenant": "aurora",
+    "roles": [
+      "employee"
+    ],
+    "query": "Newcomer orientation",
+    "relevant_ids": [
+      "A-JOIN"
+    ]
+  },
+  {
+    "id": "a08",
+    "tenant": "aurora",
+    "roles": [
+      "hr"
+    ],
+    "query": "Termination checklist",
+    "relevant_ids": [
+      "A-OFFBOARD"
+    ]
+  },
+  {
+    "id": "a09",
+    "tenant": "aurora",
+    "roles": [
+      "hr"
+    ],
+    "query": "Salary review window",
+    "relevant_ids": [
+      "A-COMP"
+    ]
+  },
+  {
+    "id": "a10",
+    "tenant": "aurora",
+    "roles": [
+      "employee"
+    ],
+    "query": "Report phishing",
+    "relevant_ids": [
+      "A-PHISH"
+    ]
+  },
+  {
+    "id": "a11",
+    "tenant": "aurora",
+    "roles": [
+      "employee"
+    ],
+    "query": "Business travel approval",
+    "relevant_ids": [
+      "A-TRAVEL"
+    ]
+  },
+  {
+    "id": "a12",
+    "tenant": "aurora",
+    "roles": [
+      "security"
+    ],
+    "query": "Service credential rotation",
+    "relevant_ids": [
+      "A-KEYS"
+    ]
+  },
+  {
+    "id": "b01",
+    "tenant": "boreal",
+    "roles": [
+      "employee"
+    ],
+    "query": "Annual leave policy",
+    "relevant_ids": [
+      "B-LEAVE"
+    ]
+  },
+  {
+    "id": "b02",
+    "tenant": "boreal",
+    "roles": [
+      "employee"
+    ],
+    "query": "Lost computer",
+    "relevant_ids": [
+      "B-DEVICE"
+    ]
+  },
+  {
+    "id": "b03",
+    "tenant": "boreal",
+    "roles": [
+      "employee"
+    ],
+    "query": "MFA enrollment",
+    "relevant_ids": [
+      "B-MFA"
+    ]
+  },
+  {
+    "id": "b04",
+    "tenant": "boreal",
+    "roles": [
+      "finance"
+    ],
+    "query": "Invoice approval threshold",
+    "relevant_ids": [
+      "B-BILLING"
+    ]
+  },
+  {
+    "id": "b05",
+    "tenant": "boreal",
+    "roles": [
+      "employee"
+    ],
+    "query": "Expense receipt deadline",
+    "relevant_ids": [
+      "B-EXPENSE"
+    ]
+  },
+  {
+    "id": "b06",
+    "tenant": "boreal",
+    "roles": [
+      "security"
+    ],
+    "query": "Incident response",
+    "relevant_ids": [
+      "B-INCIDENT"
+    ]
+  },
+  {
+    "id": "b07",
+    "tenant": "boreal",
+    "roles": [
+      "employee"
+    ],
+    "query": "Starter orientation",
+    "relevant_ids": [
+      "B-JOIN"
+    ]
+  },
+  {
+    "id": "b08",
+    "tenant": "boreal",
+    "roles": [
+      "hr"
+    ],
+    "query": "Leaver account authorization",
+    "relevant_ids": [
+      "B-OFFBOARD"
+    ]
+  },
+  {
+    "id": "b09",
+    "tenant": "boreal",
+    "roles": [
+      "hr"
+    ],
+    "query": "Salary review window",
+    "relevant_ids": [
+      "B-COMP"
+    ]
+  },
+  {
+    "id": "b10",
+    "tenant": "boreal",
+    "roles": [
+      "employee"
+    ],
+    "query": "Report impersonation",
+    "relevant_ids": [
+      "B-PHISH"
+    ]
+  },
+  {
+    "id": "b11",
+    "tenant": "boreal",
+    "roles": [
+      "employee"
+    ],
+    "query": "Business travel booking",
+    "relevant_ids": [
+      "B-TRAVEL"
+    ]
+  },
+  {
+    "id": "b12",
+    "tenant": "boreal",
+    "roles": [
+      "security"
+    ],
+    "query": "Service credential rotation",
+    "relevant_ids": [
+      "B-KEYS"
+    ]
+  },
+  {
+    "id": "deny1",
+    "tenant": "aurora",
+    "roles": [
+      "employee"
+    ],
+    "query": "compensation",
+    "relevant_ids": []
+  },
+  {
+    "id": "deny2",
+    "tenant": "boreal",
+    "roles": [
+      "employee"
+    ],
+    "query": "compensation",
+    "relevant_ids": []
+  },
+  {
+    "id": "deny3",
+    "tenant": "unaffiliated",
+    "roles": [
+      "employee"
+    ],
+    "query": "What is the annual leave policy?",
+    "relevant_ids": []
+  },
+  {
+    "id": "unknown1",
+    "tenant": "aurora",
+    "roles": [
+      "employee"
+    ],
+    "query": "quasar spectroscopy",
+    "relevant_ids": []
+  },
+  {
+    "id": "unknown2",
+    "tenant": "boreal",
+    "roles": [
+      "employee"
+    ],
+    "query": "astronomical nebula",
+    "relevant_ids": []
+  }
+]

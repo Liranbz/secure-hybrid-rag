@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secure-hybrid-rag-lab"
+version = "0.1.0"
+description = "Offline permission-aware hybrid retrieval and grounded citation evaluation"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+embeddings = ["sentence-transformers>=3.1,<6"]
+
+[tool.setuptools.packages.find]
+include = ["secure_rag*"]
+
+[tool.setuptools.package-data]
+secure_rag = ["data/*.json"]

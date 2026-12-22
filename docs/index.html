@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Secure Hybrid RAG Lab | Liran Ben-Zion</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+<main class="shell">
+  <header class="topbar">
+    <div class="wordmark"><span class="mark" aria-hidden="true">⟐</span> SECURE HYBRID RAG LAB</div>
+    <a href="https://github.com/Liranbz" class="link">Liran Ben-Zion ↗</a>
+  </header>
+  <section class="hero">
+    <div><div class="eyebrow">RESEARCH ENGINEERING / RETRIEVAL EVALUATION</div>
+    <h1>Relevance without<br><em>permission leakage.</em></h1>
+    <p>Inspect lexical, dense-proxy and fused rankings inside a synthetic multi-tenant enterprise. Permissions are applied before indexing or scoring.</p></div>
+    <div class="hero-note"><span>OFFLINE BENCHMARK</span><strong><span id="query-count">29</span> <small>queries</small></strong><div id="query-breakdown">24 answerable · 5 unanswerable</div><div>All examples are synthetic.</div></div>
+  </section>
+  <section aria-label="Permission-first architecture" class="pipeline">
+    <div><span>01</span><b>Trusted identity</b><small>Tenant + assigned roles</small></div><div class="arrow" aria-hidden="true">→</div>
+    <div><span>02</span><b>ACL filter</b><small>Authorized corpus only</small></div><div class="arrow" aria-hidden="true">→</div>
+    <div><span>03</span><b>Hybrid search</b><small>BM25 + vector + RRF</small></div><div class="arrow" aria-hidden="true">→</div>
+    <div><span>04</span><b>Source verification</b><small>Recheck ACL · exact quote</small></div>
+  </section>
+  <section class="section-title"><div><div class="eyebrow">01 / MEASURE</div><h2>Method comparison</h2></div><span class="small" id="metric-caption">Macro averages over answerable cases · k = 3</span></section>
+  <div id="metric-grid" class="metric-grid" aria-live="polite"></div>
+  <div class="finding"><strong>Research finding</strong> <span id="finding-text">Loading benchmark…</span></div>
+  <section class="section-title"><div><div class="eyebrow">02 / INSPECT</div><h2>Query trace explorer</h2></div><span class="small">Deterministic replay · no live model</span></section>
+  <div class="panel">
+    <div class="controls">
+      <label for="case">Synthetic query and identity<select id="case"></select></label>
+      <fieldset><legend>Retrieval method</legend><div class="methods">
+        <label><input type="radio" name="method" value="bm25"><span>BM25</span></label>
+        <label><input type="radio" name="method" value="vector"><span>Vector</span></label>
+        <label><input type="radio" name="method" value="hybrid" checked><span>Hybrid</span></label>
+      </div></fieldset>
+    </div>
+    <div id="case-description" class="case-desc" aria-live="polite"></div>
+    <div class="trace-grid">
+      <div><h3>Ranked candidates</h3><div id="hits"></div></div>
+      <div><h3>Verified source quotes</h3><div id="citations"></div></div>
+    </div>
+  </div>
+  <section class="section-title"><div><div class="eyebrow">03 / VERIFY</div><h2>Security invariants</h2></div><span class="small">On this test fixture only</span></section>
+  <div class="verify-grid" id="verify-grid"></div>
+  <aside class="limitations"><strong>Scope &amp; limitations</strong><p>Vector search uses a transparent, hand-authored concept map plus feature hashing—not a learned model. Queries and ACLs are fixed synthetic fixtures, and quotes are extractive, not LLM-generated. Zero observed violations are not a production security guarantee. The report replays Python benchmark outputs; it does not authenticate real users or accept live queries.</p></aside>
+  <footer><a class="link" href="https://github.com/Liranbz/secure-hybrid-rag">Source and reproducibility ↗</a><span>Offline research prototype / v0.1</span></footer>
+</main>
+<script src="./results.js"></script>
+<script src="./app.js"></script>
+</body>
+</html>
